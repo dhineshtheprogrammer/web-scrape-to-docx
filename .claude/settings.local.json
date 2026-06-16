@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(npm create *)",
+      "Bash(npm install *)",
+      "Bash(npx playwright *)",
+      "Bash(npm run *)",
+      "Bash(curl *)",
+      "Bash(node -e ' *)",
+      "Bash(node -e \"const docx = require\\('docx'\\); console.log\\(Object.keys\\(docx\\).filter\\(k => /Underline|Heading|Numbering|Image|Table|External|Shading|Alignment|Page|Break/i.test\\(k\\)\\)\\)\")",
+      "Bash(xargs grep -l \"ImageRun\")",
+      "Bash(node tmp/verify-docx.js)",
+      "Bash(python3 -c ' *)",
+      "Bash(where soffice *)",
+      "Bash(where winword *)",
+      "Bash(node tmp/verify-docx2.js)",
+      "Bash(rm -rf tmp/*.docx tmp/*.json tmp/*.js tmp/*.html tmp/verify_extracted)",
+      "Bash(rm -rf tmp/verify2_extracted)",
+      "Bash(ls tmp *)",
+      "Bash(rm -rf tmp)",
+      "Bash(node e2e-test.js)",
+      "Read(//c/Users/MD/AppData/Local/Temp/claude/D--Web-scraper/**)",
+      "Read(//c/Users/MD/AppData/Local/Temp/claude/**)",
+      "Bash(mkdir -p tmp-export-test)",
+      "Bash(rm -rf tmp-export-test/*.docx tmp-export-test/*.json tmp-export-test/combined_extracted)",
+      "Bash(rm -rf tmp-export-test)",
+      "Bash(node e2e-export-test.js)",
+      "Bash(node tmp/verify-picker.js)",
+      "Bash(node e2e-picker-test.js)",
+      "Bash(tasklist)",
+      "PowerShell(Get-CimInstance *)",
+      "Bash(node --help)"
+    ]
+  }
+}

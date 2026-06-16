@@ -1,0 +1,180 @@
+.app {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1.5rem;
+  font-family: system-ui, sans-serif;
+  text-align: left;
+}
+
+.panel {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.url-bar,
+.selector-row,
+.export-panel {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.selector-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.url-bar input,
+.selector-row input {
+  flex: 1;
+  padding: 0.5rem;
+  font-size: 1rem;
+}
+
+.picker-hint {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #4f8cff;
+  font-style: italic;
+}
+
+.status-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.status-dot.open {
+  background: #2ecc71;
+}
+
+.status-dot.closed {
+  background: #ccc;
+}
+
+.current-url {
+  font-size: 0.8rem;
+  color: #666;
+  word-break: break-all;
+  flex-basis: 100%;
+}
+
+.extract-button {
+  margin-top: 0.75rem;
+}
+
+.error-banner,
+.notice-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  border-radius: 6px;
+  padding: 0.5rem 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.error-banner {
+  background: #fdecea;
+  color: #b71c1c;
+  border: 1px solid #f5c6cb;
+}
+
+.notice-banner {
+  background: #eef4ff;
+  color: #2a4d8f;
+  border: 1px solid #c7d8fb;
+}
+
+.error-banner button,
+.notice-banner button {
+  background: none;
+  border: none;
+  font-size: 1.1rem;
+  line-height: 1;
+  cursor: pointer;
+  color: inherit;
+  padding: 0 0.25rem;
+}
+
+.empty-state {
+  color: #888;
+  font-style: italic;
+}
+
+.session-list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.session-list-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.session-list-actions button {
+  font-size: 0.8rem;
+  padding: 0.2rem 0.5rem;
+}
+
+.session-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.session-item {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+  border: 1px solid #eee;
+  border-radius: 6px;
+  padding: 0.5rem 0.75rem;
+}
+
+.session-item-body {
+  flex: 1;
+}
+
+.session-item-meta {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  font-size: 0.8rem;
+  color: #666;
+  margin-top: 0.25rem;
+}
+
+.selector-tag {
+  font-family: monospace;
+  background: #f0f0f0;
+  padding: 0 0.3rem;
+  border-radius: 4px;
+}
+
+.preview-text {
+  font-size: 0.85rem;
+  color: #444;
+  margin: 0.4rem 0 0;
+}
+
+.export-panel label {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}

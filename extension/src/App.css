@@ -1,0 +1,222 @@
+.app {
+  padding: 1rem;
+  font-family: system-ui, sans-serif;
+  text-align: left;
+}
+
+.app h1 {
+  font-size: 1.1rem;
+  margin: 0 0 0.75rem;
+}
+
+.panel {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.url-bar,
+.selector-row,
+.export-panel {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.selector-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.url-bar input,
+.selector-row input {
+  flex: 1;
+  min-width: 0;
+  padding: 0.4rem 0.5rem;
+  font-size: 0.9rem;
+}
+
+.picker-hint {
+  margin: 0;
+  font-size: 0.82rem;
+  color: #4f8cff;
+  font-style: italic;
+}
+
+.status-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.status-dot.open { background: #2ecc71; }
+.status-dot.closed { background: #ccc; }
+
+.current-url {
+  font-size: 0.75rem;
+  color: #666;
+  word-break: break-all;
+  flex-basis: 100%;
+}
+
+.extract-button {
+  margin-top: 0.5rem;
+}
+
+.error-banner,
+.notice-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  border-radius: 6px;
+  padding: 0.4rem 0.6rem;
+  margin-bottom: 0.75rem;
+  font-size: 0.85rem;
+}
+
+.error-banner {
+  background: #fdecea;
+  color: #b71c1c;
+  border: 1px solid #f5c6cb;
+}
+
+.notice-banner {
+  background: #eef4ff;
+  color: #2a4d8f;
+  border: 1px solid #c7d8fb;
+}
+
+.error-banner button,
+.notice-banner button {
+  background: none;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  color: inherit;
+  padding: 0 0.2rem;
+}
+
+.empty-state {
+  color: #888;
+  font-style: italic;
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.session-list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 0.6rem;
+  font-size: 0.82rem;
+  color: #666;
+}
+
+.session-list-actions {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.session-list-actions button {
+  font-size: 0.78rem;
+  padding: 0.15rem 0.4rem;
+}
+
+.session-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.session-item {
+  display: flex;
+  gap: 0.6rem;
+  align-items: flex-start;
+  border: 1px solid #eee;
+  border-radius: 6px;
+  padding: 0.4rem 0.6rem;
+}
+
+.session-item-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.session-item-body strong {
+  font-size: 0.9rem;
+  word-break: break-word;
+}
+
+.session-item-meta {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  font-size: 0.75rem;
+  color: #666;
+  margin-top: 0.2rem;
+}
+
+.session-item-meta span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 200px;
+}
+
+.selector-tag {
+  font-family: monospace;
+  background: #f0f0f0;
+  padding: 0 0.25rem;
+  border-radius: 3px;
+}
+
+.preview-text {
+  font-size: 0.8rem;
+  color: #444;
+  margin: 0.3rem 0 0;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.export-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.export-panel > div {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.export-panel label {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.9rem;
+}
+
+button {
+  cursor: pointer;
+  padding: 0.35rem 0.7rem;
+  font-size: 0.9rem;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
